@@ -11,7 +11,7 @@ int main()
 {
 
     char pessoa1[50], pessoa2[50];
-    float idadePessoa1, idadePessoa2;
+    float idadePessoa1, idadePessoa2, media;
 
     printf("Dados da primeira pessoa:\n");
     printf("Nome: ");
@@ -25,7 +25,7 @@ int main()
     printf("Idade: ");
     scanf("%f", &idadePessoa2);
 
-    float media = (idadePessoa1 + idadePessoa2) / 2.0;
+    media = (idadePessoa1 + idadePessoa2) / 2.0;
 
     printf("A idade média de %s e %s é de %.1f anos\n", pessoa1, pessoa2, media);
 
